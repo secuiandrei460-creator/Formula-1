@@ -1,0 +1,250 @@
+/* Reset base - rimuove margini e padding di default */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Stile generale del body */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Container - limita la larghezza e centra il contenuto */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* HEADER - la barra in alto con logo e menu */
+header {
+    background-color: #e10600;
+    color: white;
+    padding: 20px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+/* NAVIGAZIONE - il menu con le 4 voci */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+/* Effetto hover sui link del menu */
+nav a:hover {
+    background-color: rgba(255,255,255,0.2);
+}
+
+/* Link attivo (pagina corrente) */
+nav a.active {
+    background-color: rgba(255,255,255,0.3);
+    font-weight: bold;
+}
+
+/* HERO - il banner grande sotto l'header */
+.hero {
+    background: linear-gradient(135deg, #1a1a1a 0%, #333 100%);
+    color: white;
+    padding: 60px 0;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 20px;
+    opacity: 0.9;
+}
+
+/* CONTENUTO - sezione principale delle pagine */
+.content {
+    padding: 50px 0;
+    background-color: #f4f4f4;
+}
+
+.content .container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+/* BOX INTRODUZIONE - solo per la home */
+.intro-box {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    grid-column: 1 / -1;
+    border-left: 5px solid #e10600;
+}
+
+.intro-box h3 {
+    color: #e10600;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.intro-box p {
+    margin-bottom: 15px;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* CARD - box per i contenuti */
+.card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #e10600;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    margin-bottom: 10px;
+    color: #555;
+    line-height: 1.8;
+}
+
+.card strong {
+    color: #333;
+}
+
+/* CARD SCUDERIE - con immagine sotto il testo */
+.team-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.team-card:hover {
+    transform: translateY(-5px);
+}
+
+.team-card h3 {
+    color: #e10600;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.team-card p {
+    margin-bottom: 8px;
+    color: #555;
+    line-height: 1.8;
+}
+
+.team-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: auto;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* CARD LEGGENDE - card più grandi per le storie */
+.legend-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    grid-column: 1 / -1;
+    border-left: 5px solid #e10600;
+}
+
+.legend-card h3 {
+    color: #e10600;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.legend-card p {
+    margin-bottom: 10px;
+    color: #555;
+}
+
+.legend-story {
+    margin-top: 15px;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #333;
+}
+
+/* Immagine dei piloti - sotto il testo */
+.legend-card img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 8px;
+    margin-top: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* FOOTER - parte finale della pagina */
+footer {
+    background-color: #1a1a1a;
+    color: white;
+    text-align: center;
+    padding: 25px 0;
+    margin-top: 50px;
+}
+
+footer p {
+    opacity: 0.8;
+}
+
+/* RESPONSIVE - adattamento per schermi piccoli (cellulari) */
+@media (max-width: 768px) {
+    /* Menu verticale su mobile */
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    /* Testi più piccoli su mobile */
+    .hero h2 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 18px;
+    }
+
+    /* Leggende sempre a tutta larghezza */
+    .legend-card {
+        grid-column: 1;
+    }
+}
